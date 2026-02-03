@@ -39,4 +39,11 @@ public class Member extends Person implements Payable {
         return "Member ID: " + id + ", Name: " + name +
                 ", Age: " + age + ", Fee: " + fee;
     }
+    public int getAge() {
+        return age;
+    }
+
+    public double getFee() {
+        return fee;
+    }
 }
